@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/src/output.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Login -->
+
+    <div id="loginPage" class="flex h-screen">
+
+      <!-- LEFT -->
+
+      <div class="w-1/2 flex items-center justify-center">
+        <div class="w-80">
+
+          <h2 class="text-2xl font-semibold text-center mb-2">Masuk</h2>
+          <p class="text-center text-gray-500 mb-6">
+            masuk ke akun yang sudah ada
+          </p>
+
+          <form class="space-y-4">
+
+            <div>
+              <label class="block mb-1">Nama :</label>
+              <input type="text" class="w-full rounded-lg border bg-green-50">
+            </div>
+
+            <div>
+              <label class="block mb-1">Kata Sandi :</label>
+              <input type="password" class="w-full rounded-lg border bg-green-50">
+            </div>
+
+            <a href="/index.html" 
+              class="w-full bg-green-400 hover:bg-green-500 text-white py-2 rounded-full text-center block">
+              Masuk
+            </a>
+
+            <!-- Lupa kata sandi -->
+
+            <p class="text-center text-sm text-gray-500 mb-2">
+              <a href="Kata sandi.html" class="text-green-500">Lupa kata sandi?</a>
+            </p>
+
+
+            <!-- Tidak memiliki akun -->
+
+            <p class="text-center text-sm text-gray-500">
+              Tidak memiliki akun?
+              <a href="register.html" class="text-green-500">Ayo daftar!</a>
+            </p>
+
+          </form>
+
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="w-1/2 bg-green-700  flex flex-col justify-center items-center text-center">
+        <h1 class="text-3xl font-semibold text-white">
+          Selamat datang <br> kembali di </br>Ecozone
+        </h1>
+
+        <img src="../img/carakter-login&register.png" class="md:w-60 absolute bottom-0 right-0">
+      </div>
+
+    </div>
+
+</body>
+</html>
